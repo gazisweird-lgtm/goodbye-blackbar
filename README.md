@@ -10,6 +10,9 @@ Free, open-source browser extension that removes baked-in black bars from videos
 
 <img width="800" height="600" alt="image (6)" src="https://github.com/user-attachments/assets/b763db13-0029-4245-9080-848a99dc3a1c" />
 
+<img width="1067" height="800" alt="image (7)" src="https://github.com/user-attachments/assets/83aec30b-b2c9-4ffb-8472-e5f28ac2ba55" />
+
+
 ## How to Install
 1. Download the latest `.zip` file from the [Releases](../../releases) page.
 2. Extract (unzip) the downloaded folder anywhere on your computer.
