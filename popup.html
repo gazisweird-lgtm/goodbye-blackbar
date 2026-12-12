@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: Arial, sans-serif; width: 300px; padding: 14px; margin: 0; color: #222; }
+    .brand { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; }
+    .brand img { border-radius: 8px; }
+    h1 { font-size: 17px; margin: 0; }
+    label.row { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; margin-top: 8px; }
+    .field { margin-top: 14px; }
+    .field > span { display: block; font-size: 13px; font-weight: bold; margin-bottom: 5px; }
+    select, input[type="text"] { width: 100%; box-sizing: border-box; padding: 6px; font-size: 14px; }
+    .customBox { display: none; margin-top: 8px; }
+    .hint { font-size: 12px; color: #666; margin-top: 6px; line-height: 1.4; }
+    .foot { font-size: 12px; color: #666; margin-top: 14px; }
+    .credit { font-size: 11px; text-align: center; opacity: 0.5; margin-top: 12px; }
+    kbd { background: #eee; border: 1px solid #ccc; border-radius: 3px; padding: 0 4px; }
+  </style>
+</head>
+<body>
+  <div class="brand"><img src="icons/logo.png" alt="" width="40" height="40"><h1>goodbye blackbar</h1></div>
+
+  <label class="row"><input type="checkbox" id="enabled"> Enabled</label>
+  <label class="row"><input type="checkbox" id="animate"> Smooth stretch animation</label>
+  <label class="row"><input type="checkbox" id="performance"> Performance mode (no animations)</label>
+  <label class="row"><input type="checkbox" id="mono"> Mono audio</label>
+  <label class="row"><input type="checkbox" id="hideWatermark"> Hide channel watermark (YouTube)</label>
+
+  <div class="hint">Mono audio starts after you click or press a key on the page. It works even when Enabled is off.</div>
+
+  <div class="field">
+    <span>Mode</span>
+    <select id="preset"></select>
+    <div class="customBox" id="customBox">
+      <input type="text" id="custom" placeholder="e.g. 1.85 or 14:9">
+    </div>
+    <div class="hint">
+      <b>Auto:</b> finds the black bars baked into the video and stretches the real picture.<br>
+      <b>Stretch:</b> fills the screen, nothing is cropped.<br>
+      <b>Fake X:Y:</b> you pick the real shape of the picture; the bars are cropped out.
+    </div>
+  </div>
+
+  <div class="field">
+    <span>Fallback ratio</span>
+    <select id="fallback"></select>
+    <div class="customBox" id="fallbackBox">
+      <input type="text" id="fallbackCustom" placeholder="e.g. 1.85 or 14:9">
+    </div>
+    <div class="hint">
+      Used in Auto mode when the site doesn't let the extension read the video.
+      Pick the real shape of the picture (without the black bars).
+    </div>
+  </div>
+
+  <div class="foot">Shortcut: <kbd>Alt</kbd> + <kbd>S</kbd> to turn on/off.</div>
+
+  <div class="credit">This add-on was made by @gazisweird (caio).</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

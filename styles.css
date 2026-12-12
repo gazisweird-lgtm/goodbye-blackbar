@@ -1,0 +1,42 @@
+html.ev-on :fullscreen video,
+html.ev-on video:fullscreen,
+html.ev-on .ytp-fullscreen video,
+html.ev-on .html5-video-player.ytp-fullscreen video.html5-main-video {
+  left: 0 !important;
+  top: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: fill !important;
+}
+
+html.ev-on.ev-fake video {
+  object-view-box: var(--ev-view, none) !important;
+  object-fit: fill !important;
+}
+
+html.ev-animate video {
+  transition: width 0.45s ease, height 0.45s ease, left 0.45s ease, top 0.45s ease !important;
+}
+
+html.ev-nowm .iv-branding,
+html.ev-nowm .annotation.iv-branding,
+html.ev-nowm .branding-img-container,
+html.ev-nowm .ytp-watermark {
+  display: none !important;
+}
+
+#ev-toast {
+  position: fixed !important;
+  top: 70px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  background: rgba(0, 0, 0, 0.85) !important;
+  color: #fff !important;
+  font: 16px Arial, sans-serif !important;
+  padding: 10px 18px !important;
+  border-radius: 8px !important;
+  z-index: 2147483647 !important;
+  pointer-events: none !important;
+}

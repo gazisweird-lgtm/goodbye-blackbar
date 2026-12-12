@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "goodbye blackbar",
+  "version": "3.1",
+  "description": "Stretch videos to fill your screen, remove baked-in black bars, fake aspect ratios (4:3, 21:9 and more) and play audio in mono.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "goodbye blackbar",
+    "default_icon": {
+      "16": "icons/small16.png",
+      "32": "icons/small32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "icons": {
+    "16": "icons/small16.png",
+    "32": "icons/small32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
