@@ -4,7 +4,7 @@ Free, open-source browser extension that removes baked-in black bars from videos
 
 <p align="center">
   <a href="../../releases/latest">
-    <img src="https://shields.io" alt="Download Goodbye Blackbars v3.1">
+    <img width="250" alt="Download Goodbye Blackbars" src="download.png" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@ Free, open-source browser extension that removes baked-in black bars from videos
 </p>
 
 ## How to Install
-1. Click the **Download Extension** button above (or go to the [Releases](../../releases) page) and download the `.zip` file.
+1. Click the **Download** button above (or go to the [Releases](../../releases) page) and download the `.zip` file.
 2. Extract (unzip) the downloaded folder anywhere on your computer.
 3. Open Chrome (or any Chromium-based browser) and go to `chrome://extensions/`.
 4. Enable **Developer mode** using the toggle in the top-right corner.
