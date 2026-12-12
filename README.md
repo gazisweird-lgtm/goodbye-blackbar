@@ -22,10 +22,8 @@ Free, open-source browser extension that removes baked-in black bars from videos
 ## Demo Video
 
 <p align="center">
-  <a href="[https://youtube.com](https://www.youtube.com/watch?v=G9rcxTPdXN0)" target="_blank">
-    <img width="600" src="[https://youtube.com](https://www.youtube.com/watch?v=G9rcxTPdXN0)" alt="Goodbye blackbars add-on demo" />
-  </a>
-</p>
+  [![Demo Video](https://www.youtube.com)](https://www.youtube.com/watch?v=G9rcxTPdXN0)
+
 
 ## How to Install
 1. Click the **Download** button above (or go to the [Releases](../../releases) page) and download the `.zip` file.
