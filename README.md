@@ -8,9 +8,12 @@ Free, open-source browser extension that removes baked-in black bars from videos
 * **Audio & Performance:** Includes a **Mono Audio** toggle and a **Performance Mode** for older hardware.
 * **Quick Shortcut:** Press `Alt + S` anytime to toggle quickly.
 
-<p align="center">
-  <img width="400" alt="Before" src="https://github.com" />
-  <img width="400" alt="After" src="https://github.com" />
+<p align="center">![Uploading image (6).jpg…]()
+
+  <img width="400" alt="Before" src="<img width="1114" height="575" alt="image" src="https://github.com/user-attachments/assets/2b45240a-e3b3-41e3-b614-9a7365a805e9" />
+" />
+  <img width="400" alt="After" src="<img width="1067" height="800" alt="image (7)" src="https://github.com/user-attachments/assets/b33842d9-e567-4bd6-a37d-60484edf7c33" />
+" />
 </p>
 
 ## How to Install
