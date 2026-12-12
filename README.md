@@ -1,6 +1,6 @@
 # Goodbye Blackbars
 
-Free, open-source browser extension that removes baked-in black bars from videos, stretches them to fill your screen, or forces custom aspect ratios like **4:3** and **21:9**.
+Free, open-source browser extension that removes baked-in black bars from videos, stretches them to fill your screen, or forces custom aspect ratios like **4:3** and **21:9**. Built originally for watching music videos on a CRT TV.
 
 ## Features
 * **Auto-Detection:** Automatically detects and crops black bars baked into videos.
@@ -8,10 +8,10 @@ Free, open-source browser extension that removes baked-in black bars from videos
 * **Audio & Performance:** Includes a **Mono Audio** toggle and a **Performance Mode** for older hardware.
 * **Quick Shortcut:** Press `Alt + S` anytime to toggle quickly.
 
-<img width="800" height="600" alt="image (6)" src="https://github.com/user-attachments/assets/b763db13-0029-4245-9080-848a99dc3a1c" />
-
-<img width="1067" height="800" alt="image (7)" src="https://github.com/user-attachments/assets/83aec30b-b2c9-4ffb-8472-e5f28ac2ba55" />
-
+<p align="center">
+  <img width="400" alt="Before" src="https://github.com" />
+  <img width="400" alt="After" src="https://github.com" />
+</p>
 
 ## How to Install
 1. Download the latest `.zip` file from the [Releases](../../releases) page.
