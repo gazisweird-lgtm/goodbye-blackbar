@@ -19,6 +19,14 @@ Free, open-source browser extension that removes baked-in black bars from videos
   <img width="380" alt="True 4:3 with extension" src="after.jpg" />
 </p>
 
+## Demo Video
+
+<p align="center">
+  <a href="https://youtube.com" target="_blank">
+    <img width="600" src="https://youtube.com" alt="Goodbye blackbars add-on demo" />
+  </a>
+</p>
+
 ## How to Install
 1. Click the **Download** button above (or go to the [Releases](../../releases) page) and download the `.zip` file.
 2. Extract (unzip) the downloaded folder anywhere on your computer.
