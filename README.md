@@ -25,7 +25,12 @@ https://github.com/user-attachments/assets/36fcc75f-671e-40e3-ae96-8a644b5f99fe
 
 [Watch video on YouTube clicking here](https://www.youtube.com/watch?v=G9rcxTPdXN0)
 
-## How to Install
+## Install links
+
+* **Chrome Web Store:** *Coming soon*
+* **Firefox Add-ons:** *Coming soon*
+
+### Manual Installation (Chrome / Chromium)
 1. Click the **Download** button above (or go to the [Releases](../../releases) page) and download the `.zip` file.
 2. Extract (unzip) the downloaded folder anywhere on your computer.
 3. Open Chrome (or any Chromium-based browser) and go to `chrome://extensions/`.
