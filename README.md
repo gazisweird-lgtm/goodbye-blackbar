@@ -9,8 +9,8 @@ Free, open-source browser extension that removes baked-in black bars from videos
 * **Quick Shortcut:** Press `Alt + S` anytime to toggle quickly.
 
 <p align="center">
-  <img width="380" alt="Fake 4:3 without extension" src="https://github.com" />
-  <img width="380" alt="True 4:3 with extension" src="https://github.com" />
+  <img width="380" alt="Fake 4:3 without extension" src="before.jpg" />
+  <img width="380" alt="True 4:3 with extension" src="after.jpg" />
 </p>
 
 
