@@ -4,7 +4,7 @@ Free, open-source browser extension that removes baked-in black bars from videos
 
 <p align="center">
   <a href="../../releases/latest">
-    <img width="250" alt="Download Goodbye Blackbars" src="download.png" />
+    <img width="420" alt="Download Goodbye Blackbars" src="download.png" />
   </a>
 </p>
 
