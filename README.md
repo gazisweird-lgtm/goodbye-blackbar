@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/36fcc75f-671e-40e3-ae96-8a644b5f99fe
 ## Install links
 
 * **Chrome Web Store:** *Coming soon*
-* **Firefox Add-ons:** *Coming soon*
+* **Firefox Add-ons:** https://addons.mozilla.org/firefox/addon/goodbyeblackbar/
 
 ### Manual Installation (Chrome / Chromium)
 1. Click the **Download** button above (or go to the [Releases](../../releases) page) and download the `.zip` file.
